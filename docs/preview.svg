@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-label="PlantCare Scan illustrated interface preview">
+<rect width="1000" height="580" fill="#eef6ee" rx="26"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="32" y="35" width="453" height="510" rx="26" fill="#fff" stroke="#dce8df"/>
+<rect x="515" y="35" width="453" height="510" rx="26" fill="#fff" stroke="#dce8df"/>
+<g transform="translate(52,55)"><rect width="34" height="34" rx="10" fill="#c6ec83"/><path d="M8 26Q8 10 27 7Q28 22 13 27M12 24L23 12" fill="none" stroke="#205a3b" stroke-width="2.6"/><text x="45" y="24" font-size="21" font-weight="700" fill="#16362a">PlantCare <tspan fill="#45945c">Scan</tspan></text></g>
+<rect x="399" y="55" width="65" height="34" rx="12" fill="#f3f8f2"/><text x="431" y="77" text-anchor="middle" fill="#2f7548" font-size="14" font-weight="700">EL / EN</text>
+<rect x="52" y="109" width="413" height="184" rx="22" fill="#e4f2da"/>
+<text x="72" y="152" font-size="32" font-weight="700" fill="#173c2a">Meet</text><text x="72" y="187" font-size="32" font-weight="700" fill="#33794d">your plant.</text>
+<text x="72" y="218" fill="#4a6451" font-size="15">One photo is enough to learn</text><text x="72" y="240" fill="#4a6451" font-size="15">how to care for it.</text>
+<g transform="translate(315,120)"><circle cx="60" cy="80" r="65" fill="#d9edcb"/><path d="M62 145Q59 88 61 24M61 132Q43 89 20 57M62 134Q88 89 106 54" fill="none" stroke="#528052" stroke-width="3"/><g fill="#72b56c" stroke="#548d52"><path d="M61 77Q35 50 61 15Q90 50 61 77Z"/><path d="M47 110Q9 111 8 52Q43 53 47 110Z"/><path d="M78 109Q76 63 116 48Q114 95 78 109Z"/></g><path d="M38 137h48l-8 28H46z" fill="#d6a77d"/></g>
+<rect x="52" y="305" width="413" height="48" rx="13" fill="#247b4c"/><text x="258" y="335" font-size="16" text-anchor="middle" fill="white" font-weight="700">Photograph a plant</text>
+<rect x="52" y="363" width="202" height="43" rx="12" fill="#fff" stroke="#dce8df"/><rect x="263" y="363" width="202" height="43" rx="12" fill="#fff" stroke="#dce8df"/><text x="153" y="389" text-anchor="middle" font-size="15" font-weight="700" fill="#306442">From gallery</text><text x="364" y="389" text-anchor="middle" font-size="15" font-weight="700" fill="#306442">My plants</text>
+<rect x="52" y="416" width="413" height="58" rx="13" fill="#f6fbf5" stroke="#e0ebde"/><text x="69" y="439" font-size="16" font-weight="700" fill="#16362a">Health check</text><text x="69" y="459" font-size="13" fill="#60766a">Photograph leaves with suspicious symptoms</text>
+<text x="52" y="508" font-size="21" font-weight="700" fill="#16362a">My plants</text>
+<text x="535" y="80" font-size="17" font-weight="700" fill="#33794d">YOUR CARE GUIDE</text>
+<text x="535" y="124" font-size="29" font-weight="700" fill="#16362a">Monstera</text><text x="535" y="147" font-size="15" font-style="italic" fill="#60766a">Monstera deliciosa</text>
+<rect x="535" y="163" width="413" height="46" rx="13" fill="#247b4c"/><text x="742" y="191" text-anchor="middle" font-size="15" font-weight="700" fill="white">Save to my plants</text>
+<rect x="535" y="223" width="413" height="135" rx="16" fill="#f2f8f2" stroke="#deebe0"/><text x="552" y="249" font-size="20" font-weight="700" fill="#16362a">Watering journal</text><text x="552" y="274" font-size="14" fill="#60766a">Track the last watering and next soil check.</text><rect x="551" y="289" width="181" height="42" rx="11" fill="#247b4c"/><text x="642" y="315" font-size="14" font-weight="700" fill="white" text-anchor="middle">I watered today</text><rect x="742" y="289" width="190" height="42" rx="11" fill="white" stroke="#dce8df"/><text x="837" y="315" font-size="13" font-weight="700" fill="#306442" text-anchor="middle">Checked, no water needed</text>
+<text x="535" y="390" font-size="20" font-weight="700" fill="#16362a">Care guide</text>
+<g fill="#fff" stroke="#e1ece0"><rect x="535" y="405" width="201" height="111" rx="15"/><rect x="747" y="405" width="201" height="111" rx="15"/></g>
+<text x="550" y="434" font-size="15" fill="#417d51" font-weight="700">Watering</text><text x="550" y="462" font-size="18" fill="#193e2a" font-weight="700">Moderate</text><text x="550" y="487" font-size="13" fill="#526c5d">Check the top soil first.</text>
+<text x="762" y="434" font-size="15" fill="#417d51" font-weight="700">Light</text><text x="762" y="462" font-size="18" fill="#193e2a" font-weight="700">Indirect light</text><text x="762" y="487" font-size="13" fill="#526c5d">Bright, away from harsh sun.</text>
+</g></svg>
